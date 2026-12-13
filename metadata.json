@@ -1,0 +1,6 @@
+{
+  "name": "BookFlow",
+  "description": "BookFlow — An immersive, premium Android PDF book reader with realistic 3D page-turning, classic two-page book spreads, reading themes, annotations, and local reading analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
